@@ -94,7 +94,7 @@ header, main, section, footer, .hero-card, .hero, .wrap, .container {
 /* 2. Hero Morphing Liquid Aura */
 .pf-hero-aura {
   position: absolute;
-  inset: -28px;
+  inset: 0;
   pointer-events: none;
   z-index: 0;
   overflow: hidden;
