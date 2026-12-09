@@ -1,7 +1,10 @@
-const CACHE_NAME = 'portfolio01-neon-v5';
+const CACHE_NAME = 'portfolio01-neon-v6';
 const CORE_ASSETS = [
   './',
   './index.html',
+  './en.html',
+  './ja.html',
+  './route/index.html',
   './manifest.json',
   './assets/icon-192.png',
   './assets/icon-512.png',
