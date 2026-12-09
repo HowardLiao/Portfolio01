@@ -1,4 +1,4 @@
-const CACHE_NAME = 'portfolio01-neon-v6';
+const CACHE_NAME = 'portfolio01-neon-v7';
 const CORE_ASSETS = [
   './',
   './index.html',

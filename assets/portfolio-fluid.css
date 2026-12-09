@@ -557,28 +557,13 @@ header, main, section, footer, .hero-card, .hero, .wrap, .container {
   border-color: var(--pf-fluid-accent);
 }
 
-/* Mobile Responsive Adjustments — zero overlap with bottom mobile dock */
-@media (max-width: 768px) {
+/* Mobile & Tablet Responsive Adjustments — hide fluid dock so it never overlaps Hero/body text */
+@media (max-width: 960px) {
   #pfFluidDock {
-    left: 10px;
-    bottom: 70px;
-    padding: 3px 5px;
-    opacity: 0.82;
-    transform: scale(0.88);
-    transform-origin: left bottom;
+    display: none !important;
   }
-  #pfFluidDock:hover,
-  #pfFluidDock:active {
-    opacity: 1;
-    transform: scale(0.96);
-  }
-  .pf-dock-label {
-    display: none;
-  }
-  .pf-mode-btn {
-    padding: 3px 7px;
-    font-size: 10.5px;
-  }
+}
+@media (max-width: 768px) {
   .pf-inspect-hint {
     display: none;
   }

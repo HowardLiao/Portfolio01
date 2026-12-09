@@ -3874,7 +3874,7 @@ h1, h2, h3, .section-title, .hero-name {
 
 /* Refined museum-grade watermark opacity so it never competes with body/calculator text */
 .watermark-overlay {
-  opacity: 0.12 !important;
+  opacity: 0.035 !important;
 }
 
 /* Fix masthead brand & responsive breakpoint override (line 3375 fix) */
@@ -4410,6 +4410,21 @@ html[data-theme="obsidian"] .watermark-overlay {
   opacity: 0.04 !important;
   filter: invert(1);
 }
+html[data-theme="obsidian"] .badge-pill.rust {
+  background: rgba(249, 115, 22, 0.16) !important;
+  color: #FDBA74 !important;
+  border-color: rgba(249, 115, 22, 0.38) !important;
+}
+html[data-theme="obsidian"] .badge-pill.amber {
+  background: rgba(245, 158, 11, 0.16) !important;
+  color: #FDE68A !important;
+  border-color: rgba(245, 158, 11, 0.38) !important;
+}
+html[data-theme="obsidian"] .badge-pill.forest {
+  background: rgba(16, 185, 129, 0.16) !important;
+  color: #6EE7B7 !important;
+  border-color: rgba(16, 185, 129, 0.38) !important;
+}
 html[data-theme="obsidian"] table th {
   background: #1E293B !important;
   color: #F8FAFC !important;
@@ -4512,6 +4527,21 @@ html[data-theme="klimt"] .nav-pill.strategic-pill {
 html[data-theme="klimt"] .watermark-overlay {
   opacity: 0.04 !important;
   filter: invert(1);
+}
+html[data-theme="klimt"] .badge-pill.rust {
+  background: rgba(234, 179, 8, 0.16) !important;
+  color: #FDE047 !important;
+  border-color: rgba(234, 179, 8, 0.4) !important;
+}
+html[data-theme="klimt"] .badge-pill.amber {
+  background: rgba(245, 158, 11, 0.18) !important;
+  color: #FEF08A !important;
+  border-color: rgba(245, 158, 11, 0.4) !important;
+}
+html[data-theme="klimt"] .badge-pill.forest {
+  background: rgba(52, 211, 153, 0.16) !important;
+  color: #A7F3D0 !important;
+  border-color: rgba(52, 211, 153, 0.38) !important;
 }
 html[data-theme="klimt"] table th {
   background: #2A2340 !important;
@@ -5126,7 +5156,7 @@ html[data-theme="klimt"] .nd-fit-card {
 [data-theme="klimt"] .tri-route-tag{background:rgba(56,189,248,.16) !important;color:#7DD3FC !important}
 
 </style>
-  <link rel="stylesheet" href="assets/portfolio-fluid.css?v=2.1.0">
+  <link rel="stylesheet" href="assets/portfolio-fluid.css?v=2.2.0">
 </head>
 <body>
 
@@ -6359,7 +6389,7 @@ html[data-theme="klimt"] .nd-fit-card {
  <div class="note" style="margin-top:22px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;"><span><b>四大多核心中樞（HowardAGent / HowardRoute / HowardAIDC / HowardPro）</b>已整合於下方互動架構檢視器，可點選切換工程規格、資安標準與 SLA 配置。</span><a href="#architecture" style="display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:999px;background:var(--accent-orange,#A83212);color:#fff;font-weight:700;font-size:13px;text-decoration:none;white-space:nowrap;">⚙️ 前往四大中樞互動檢視器 →</a></div>
  <h3 style="margin-top:26px">平台設計圖：架構總覽＋UML 2.x 全 14 種圖型</h3><p class="mute">以高階智造品保情境（NCR／8D、SPC 預警、電子簽核、IEC 62443 分區）描述三個核心元件。點圖可放大檢視。</p><div class="la-um" id="laum"><h4>🏛️ Howard AI Architecture Stack (HAAS) — 零信任企業瀏覽器與 AI 全端動態流動架構</h4><div class="haas-live-wrap" style="background:#ffffff;border:1px solid rgba(245,158,11,0.45);border-radius:14px;overflow:hidden;margin-bottom:18px;box-shadow:0 8px 24px rgba(15,23,42,0.08);"><iframe class="haas-live-frame" src="assets/drawio/haas_live_flow.html?embed=1" title="Howard AI Architecture Stack (HAAS) Live Flowing Architecture" loading="lazy" style="width:100%;height:680px;border:none;display:block;background:#ffffff;"></iframe><div style="padding:12px 16px;background:#f8fafc;border-top:1px solid #e2e8f0;color:#1e293b;font-size:13px;line-height:1.55;"><div><b>Howard AI Architecture Stack (HAAS)</b> — 即時動態視覺化呈現 Enterprise Browser（Prisma Access Browser / Island / Chrome Enterprise）零信任客戶端邊界、RAG &amp; LLM、Tools via MCP Browser Sandbox、Output DLP 與右側 Cross-Cutting Security &amp; Governance 縱貫防禦軸資料流。</div><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;"><a href="assets/drawio/haas_live_flow.html" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:8px;background:#d97706;color:#fff;font-size:12.5px;font-weight:700;text-decoration:none;">⚡ 全螢幕動態版</a><a href="assets/drawio/drawio_interactive_viewer.html?diagram=haas" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:8px;background:#2563EB;color:#fff;font-size:12.5px;font-weight:700;text-decoration:none;">🔍 Draw.io 動態向量版</a><a href="assets/drawio/Howard_AI_Architecture_Stack.png" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:8px;border:1px solid #cbd5e1;background:#ffffff;color:#0f172a;font-size:12.5px;font-weight:600;text-decoration:none;">🖼️ 高解析靜態圖</a><a href="assets/drawio/Howard_AI_Architecture_Stack.drawio" download="Howard_AI_Architecture_Stack.drawio" style="display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:8px;border:1px solid #cbd5e1;background:#ffffff;color:#0f172a;font-size:12.5px;font-weight:600;text-decoration:none;">📥 .drawio 原檔</a></div></div></div><script>if(!window.__haasResizeBound){window.__haasResizeBound=true;window.addEventListener("message",function(e){if(e.data&&e.data.type==="haas-resize"&&e.data.height){var h=Math.ceil(Number(e.data.height));if(h>150){document.querySelectorAll(".haas-live-frame").forEach(function(f){if(!e.source||f.contentWindow===e.source)f.style.height=h+"px";});}}});window.addEventListener("resize",function(){document.querySelectorAll(".haas-live-frame").forEach(function(f){try{f.contentWindow&&f.contentWindow.postMessage({type:"haas-request-height"},"*");}catch(err){}});});}</script><div class="note" style="margin-top:14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;"><span><b>UML 2.x 全 14 種系統架構模型圖資</b>（含最新修訂版狀態機、循序、部署與安全分區圖）已統一整合於下方「Enterprise Blueprints」高清燈箱互動圖庫。</span><a href="#uml" style="display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:999px;background:var(--accent-orange,#A83212);color:#fff;font-weight:700;font-size:13px;text-decoration:none;white-space:nowrap;">📐 前往 UML 2.x 互動圖庫 →</a></div></div>
  <h3 style="margin-top:26px">沿著智造價值鏈排的 AI 場景</h3><p class="mute">以「經濟效益 × 可行性 × 可重用」三軸評分。A 為優先投入、B 為第二波、C 為數週內可見成果的快速勝利。</p><div class="tabs" id="laucf"><button class="tab on" data-u="all">全部</button><button class="tab" data-u="A">A 優先</button><button class="tab" data-u="B">B 第二波</button><button class="tab" data-u="C">C 快速勝利</button></div><div class="la-uc" id="lauc"><div class="la-c" data-p="A"><span class="p">A</span><div class="v">品質</div><h4 style="margin-top:6px">SPC／AOI 異常預警</h4><p>訂閱 MES、AOI 與測試站資料流，偵測趨勢偏移，在超規前提醒工程師。</p><div class="k">指標：不良率、重工與報廢成本、出貨放行時間</div></div><div class="la-c" data-p="A"><span class="p">A</span><div class="v">製造</div><h4 style="margin-top:6px">設備預防保養</h4><p>以置件機、回焊爐與測試機台的運轉資料預測保養時點，減少非計畫停機。</p><div class="k">指標：OEE、非計畫停機時數</div></div><div class="la-c" data-p="A"><span class="p">A</span><div class="v">供應鏈</div><h4 style="margin-top:6px">缺料、替代料與呆滯預警</h4><p>結合 S/4HANA 訂單、庫存、APS 與 PLM 變更，提早發現缺料、替代料機會與呆滯料。</p><div class="k">指標：存貨周轉天數、齊套率、呆滯金額</div></div><div class="la-c" data-p="A"><span class="p">A</span><div class="v">品質</div><h4 style="margin-top:6px">NCR／8D 初稿 Agent</h4><p>彙整檢驗紀錄、相似歷史案例與 SOP，產出 NCR 與 8D 初稿供品保核可。</p><div class="k">指標：結案天數、重複發生率</div></div><div class="la-c" data-p="B"><span class="p">B</span><div class="v">業務</div><h4 style="margin-top:6px">規格與報價知識檢索</h4><p>相似規格、歷史報價與工時檢索，縮短報價準備時間；客戶設計圖只走地端模型。</p><div class="k">指標：報價週期、報價命中率</div></div><div class="la-c" data-p="B"><span class="p">B</span><div class="v">研發／NPI</div><h4 style="margin-top:6px">ECN 影響分析</h4><p>PLM 設計變更自動列出受影響的 BOM、工單、庫存與檢驗計畫。</p><div class="k">指標：變更導致的錯料與重工</div></div><div class="la-c" data-p="B"><span class="p">B</span><div class="v">品質／客戶</div><h4 style="margin-top:6px">客戶稽核文件準備助理</h4><p>依 IATF 16949 與客戶稽核條文找出對應 SOP、紀錄與追溯資料，整理成稽核清單。</p><div class="k">指標：稽核準備人天、缺失數</div></div><div class="la-c" data-p="B"><span class="p">B</span><div class="v">製造</div><h4 style="margin-top:6px">虛擬量測與測試時間預測</h4><p>以製程參數預估關鍵特性與 Burn-in 結果，減少等待；正式放行仍以實測為準。</p><div class="k">指標：測試等待時間、抽檢比例</div></div><div class="la-c" data-p="C"><span class="p">C</span><div class="v">營運</div><h4 style="margin-top:6px">SOP／規範知識庫</h4><p>Agentic RAG 回答同仁的 SOP 與表單問題，答案附文件版本與來源。</p><div class="k">指標：新人上手時間、重複詢問數</div></div><div class="la-c" data-p="C"><span class="p">C</span><div class="v">財務</div><h4 style="margin-top:6px">單據 OCR 自動入帳</h4><p>發票與單據辨識後產生傳票草稿，會計確認後過帳。</p><div class="k">指標：每張單據處理時間</div></div><div class="la-c" data-p="C"><span class="p">C</span><div class="v">資訊</div><h4 style="margin-top:6px">S/4HANA 新流程問答</h4><p>把 16 項新功能與 27 項流程優化的教材與 SOP 做成知識庫，支援切換後的使用者。</p><div class="k">指標：切換後服務台工單數</div></div><div class="la-c" data-p="C"><span class="p">C</span><div class="v">資訊</div><h4 style="margin-top:6px">AI 程式審查</h4><p>內部開發與 SI 交付程式經 AI 審查與 DevSecOps 品質關卡。</p><div class="k">指標：Lead Time、缺陷逃逸率</div></div></div>
- <h3 style="margin-top:26px">AI 治理：以 ISO 27001 為底，延伸到 ISO 42001 與客戶稽核</h3><div class="tw"><table class=""><tr><th>面向</th><th>機制</th><th>依據</th></tr><tr><td class="lb">資料分級</td><td>公開／內部／機密／客戶機密四級；客戶設計圖、報價與配方不送未核准的外部模型</td><td>ISO 27001、各國個資法</td></tr><tr><td class="lb">模型風險</td><td>上線前評測正確率、幻覺率；回答強制附來源；高風險用例人工複核</td><td>ISO 42001、NIST AI RMF</td></tr><tr><td class="lb">電子紀錄</td><td>AI 產出的建議與人員核可都留稽核軌跡；Bronze 層只增不改</td><td>IATF 16949、客戶稽核、ALCOA+</td></tr><tr><td class="lb">OT 安全</td><td>AI 不直接控制機台；參數建議經 MES 與工程師核可後執行</td><td>IEC 62443</td></tr><tr><td class="lb">權限稽核</td><td>模型網關統一身分驗證、遮罩、完整日誌；Token 依事業群分攤</td><td>零信任</td></tr><tr><td class="lb">供應商</td><td>合約明訂資料不得用於訓練、資料留存地點與刪除時限</td><td>ISO 27036</td></tr></table></div>
+ <div class="note" style="margin-top:22px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;"><span>🛡️ <b>AI 治理與合規體系（ISO 27001 → ISO 42001、資料四級分級、IATF 16949 / ALCOA+、IEC 62443）</b>已完整彙整於下方治理專章。</span><a href="#gov" style="display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:999px;background:var(--accent-rust,#A83212);color:#fff;font-weight:700;font-size:13px;text-decoration:none;white-space:nowrap;">🛡️ 前往 09 · AI 治理與風險 →</a></div>
  <div class="la-lb" id="lalbx" hidden role="dialog" aria-modal="true"><button class="x" id="lalbc">✕</button><div class="in" id="lalbi"><img id="lalbimg" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1 1'/%3E" alt="Lightbox preview" draggable="false"><div class="wm3 wm2"></div></div><div class="cap" id="lalbcap"></div></div>
  <script>(function(){var D=[{"id":"L5","t":"使用者入口","it":["員工助理：在 Teams 或入口網站直接問 SOP、規格、表單","產線看板：OEE、SPC、AOI 異常告警推播","主管戰情：良率、存貨周轉、交期與毛利，依事業群與廠別呈現"],"tech":"Power BI 或 Superset／Grafana；Teams Bot","f":"全球各廠同一套指標口徑，報表可依事業群切換"},{"id":"L4","t":"AI 產品","it":["品質 Copilot：NCR 初稿、8D 根因建議、客訴回覆草稿","報價助理：相似規格與歷史報價檢索","供應鏈預警：缺料、替代料、呆滯與交期風險"],"tech":"每個產品有事業群 PO、驗收標準與損益科目；新用例照黃金路徑上線","f":"每個 AI 產品指定事業群 PO，上線前先定驗收標準"},{"id":"L3","t":"HowardAGent 應用中樞","it":["Agentic RAG：SOP、IATF 16949 文件、客戶規範，Hybrid 向量檢索強制附版本來源","Model Context Protocol (MCP)：把 S/4HANA、MES、PLM、QMS 封裝為受控 Tool（Text2SQL 嚴格唯讀）","跨部門業務 Agent：HR 履歷初步篩選、財務對帳、採購詢價比價、產線品質 NCR／8D 初稿生成","Human-in-the-Loop：所有寫回 S/4HANA 與工單動作一律經主管人員線上審核核可"],"tech":"LangGraph / n8n 編排；MCP 協議；向量庫 Qdrant / pgvector","f":"回答必附文件版本與來源，寫回 S/4HANA 一律人員核可"},{"id":"L2","t":"HowardRoute 閘道＋HowardAIDC 算力＋HowardPro 預測核心","it":["HowardRoute（LiteLLM）：單一 OpenAI 相容網關、Smart Routing 智慧動態分流（小模型分流省 30%+ 成本）、毫秒級自動備援 Fallback、事業群 Token 配額與計費","HowardAIDC 算力中心：K8s GPU 資源調度、NVIDIA GPU Operator、MIG 虛擬切片、Volcano 排程、多租戶配額隔離、地端 AIDC 800V DC 液冷機櫃適配","推論服務叢集：vLLM 高吞吐叢集（PagedAttention、Continuous Batching、KV Cache 優化），延遲降 35%、吞吐量提升 3 倍","HowardPro 預測大腦：替代料智能比對選用、工單齊套料預測、設備預防保養、虛擬量測、Domain Twin 數位員工","AI FinOps 與全鏈路監控：Token 級即時看板、Langfuse/OTel 鏈路追蹤、漂移分析與異常熔斷"],"tech":"LiteLLM 閘道；vLLM 推論叢集；K8s GPU Operator＋Volcano；AutoML＋MLflow","f":"客戶機密與製造數據地端 vLLM 推論；替代料與齊套料主動預測不改動 SAP Clean Core"},{"id":"L1","t":"資料產品與湖倉","it":["Gold 主題：批號／序號追溯、良率與 OEE、存貨周轉、齊套料、SPC","主資料：料號、批號、客戶、機台一物一名","資料目錄與血緣：知道每個 AI 答案的資料從哪來","特徵庫：機台與製程特徵供各廠模型重用"],"tech":"依蜂巢 D04：SAP Datasphere／Fabric／MinIO＋Iceberg＋Trino；DataHub","f":"沿用蜂巢計畫資料湖倉，不另建資料孤島"},{"id":"L0","t":"系統來源與雙環資料匯流排（蜂巢計畫）","it":["IT 環：S/4HANA（Clean Core）、PLM、QMS、APS 經 CDC 異動捕捉與 API 實時進湖","OT 環：SMT、AOI、ICT、測試機台經 OPC UA／SECS-GEM、MQTT 由各廠邊緣閘道上送","斷線不停線：邊緣閘道本地佇列，網路中斷產線不停，復網後依時序自動補傳與去重","雙核心資料底座：總部 S/4HANA 為財務交易單一真理源，廠區邊緣節點離線自治"],"tech":"Kafka 或 Azure Service Bus；EMQX 邊緣閘道；Debezium CDC","f":"沿用蜂巢計畫 API 平台與各廠邊緣閘道，不碰 SAP 核心"},{"id":"GOV","t":"治理與安全主軸","it":["ISO 42001 AI 管理系統與使用規範","ISO 27001 資料分級、零信任身分","IEC 62443 IT／OT 分區","IATF 16949 與客戶稽核：電子紀錄與稽核軌跡"],"tech":"WAAP＋旁路 API 安全；模型網關統一日誌","f":"AI 規範納入企業既有 ISO 27001 文件體系"}];var L={"t":"技術選項","f":"企業重點","c":"："};
  function h(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
@@ -6409,7 +6439,7 @@ html[data-theme="klimt"] .nd-fit-card {
          ========================================================================== -->
     <section id="hive" class="strategic-section reveal" aria-label="企業級 AI 專區 - hive">
       <div class="container">
-<div class="eyebrow">10 · Blueprint</div><h2>資料與整合底座實施藍圖（蜂巢計畫）</h2><p class="sub">Project Hive: one API platform, one lakehouse</p>
+<div class="eyebrow">07 · Blueprint</div><h2>資料與整合底座實施藍圖（蜂巢計畫）</h2><p class="sub">Project Hive: one API platform, one lakehouse</p>
  <p class="lead">把內湖總部、台灣與海外工廠（先以新廠為試點）串成一個 API 平台與一座資料湖倉。在 S/4HANA 的 Clean Core 之外，接通 MES、PLM、QMS、APS 與機台資料，作為 BI、KPI、批號追溯與 AI 應用的共同底座。</p>
  <div class="la-meta"><span><b>版本</b>v1.0 到任前提案</span><span><b>起算</b>W1＝到任日</span><span><b>第一批裁示</b>D01 範圍、D02 窗口、D03 試點廠</span><span><b>規劃者</b>廖倫豪 博士</span></div>
 <div class="tabs" id="hiveTabs" role="tablist" style="margin:18px 0 14px;display:flex;flex-wrap:wrap;gap:8px;">
@@ -6469,7 +6499,7 @@ html[data-theme="klimt"] .nd-fit-card {
          ========================================================================== -->
     <section id="org" class="strategic-section reveal" aria-label="企業級 AI 專區 - org">
       <div class="container">
-<div class="eyebrow">07 · Organization</div>
+<div class="eyebrow">08 · Organization</div>
  <h2>AI 組織、人才梯隊與 PO 學院</h2><p class="sub">Central platform + embedded business teams</p>
  <div class="tw"><table><tr><th>團隊</th><th>職責</th><th>關鍵角色</th><th>第一年人數（初估）</th></tr><tr><td class="lb">AI 平台工程</td><td>模型閘道、Agent 編排、MLOps／LLMOps、監控</td><td>平台技術主管、平台工程師、SRE</td><td>6–8</td></tr><tr><td class="lb">資料產品</td><td>湖倉、主資料、特徵庫、資料契約</td><td>資料技術主管、資料工程師、資料架構師</td><td>5–7</td></tr><tr><td class="lb">AI 應用與科學</td><td>模型開發、評測、RAG 調校</td><td>ML 技術主管、資料科學家、AI 工程師</td><td>5–7</td></tr><tr><td class="lb">AI 治理與資安</td><td>ISO 42001、模型風險、資料分級</td><td>治理經理（與資安處協作）</td><td>1–2</td></tr><tr><td class="lb">事業群嵌入</td><td>用例落地、流程再造</td><td>BU PO、業務分析師、Champions</td><td>由 BU 編制</td></tr></table></div>
  <div class="grid3" style="margin-top:16px">
@@ -6487,7 +6517,7 @@ html[data-theme="klimt"] .nd-fit-card {
          ========================================================================== -->
     <section id="gov" class="strategic-section reveal" aria-label="企業級 AI 專區 - gov">
       <div class="container">
-<div class="eyebrow">08 · Governance</div>
+<div class="eyebrow">09 · Governance</div>
  <h2>AI 治理、資安與風險</h2><p class="sub">Build on ISO 27001, extend to ISO 42001</p>
  <div class="grid2">
   <div class="tw"><table><tr><th>面向</th><th>機制</th><th>標準</th></tr><tr><td class="lb">資料分級</td><td>公開／內部／機密／客戶機密四級；決定可上雲、可進模型的範圍</td><td>ISO 27001、個資法</td></tr><tr><td class="lb">模型風險</td><td>上線前評測正確率、幻覺率與偏差；高風險用例需人工複核</td><td>ISO 42001、NIST AI RMF</td></tr><tr><td class="lb">權限與稽核</td><td>模型閘道統一身分驗證、遮罩與完整日誌</td><td>零信任</td></tr><tr><td class="lb">OT 安全</td><td>AI 不直接控制設備；建議經 MES 與人員核可後執行</td><td>IEC 62443</td></tr><tr><td class="lb">供應商</td><td>合約明訂資料不得用於訓練、資料留存地點</td><td>ISO 27036</td></tr></table></div>
@@ -6503,9 +6533,9 @@ html[data-theme="klimt"] .nd-fit-card {
          ========================================================================== -->
     <section id="works" class="strategic-section reveal" aria-label="企業級 AI 專區 - works">
       <div class="container">
-<div class="eyebrow">12 · Portfolio</div>
+<div class="eyebrow">10 · Case Library</div>
  <h2>AI 架構作品集</h2><p class="sub">Architecture &amp; case library</p>
- <p class="lead">上一節的 16 個 AI 架構與顧問專案，共用同一套架構骨幹；這套骨幹也是本頁企業級 AI 平台藍圖的來源。下圖整理骨幹分層，矩陣標出各專案用到哪些模式。</p>
+ <p class="lead">歷年累積的 16 個跨產業 AI 架構與顧問專案，共用同一套架構骨幹；這套骨幹也是本頁企業級 AI 平台藍圖的來源。下圖整理骨幹分層，矩陣標出各專案用到哪些模式。</p>
  <div class="pf-stats"><div><b>16</b><span>專案</span></div><div><b>7</b><span>領域</span></div><div><b>8</b><span>共用模式</span></div></div>
  <h3>共用架構骨幹</h3>
  <div class="pf-diag" role="img" aria-label="五層參考架構：應用層、AI 閘道與編排層、資料與預測層、既有核心系統，右側貫穿治理與資安"><svg viewBox="0 0 1000 400" xmlns="http://www.w3.org/2000/svg" font-size="13"><rect x="20" y="16" width="770" height="66" fill="var(--card)" stroke="var(--line)"/><text x="36" y="41" font-weight="700" fill="var(--green)">① 互動與應用層</text><text x="36" y="65" fill="var(--mute)" font-size="12.5">Agent 應用中樞 · Agentic 工作流 · Copilot · 臨床決策模擬 · 防詐情境模擬</text><rect x="20" y="92" width="770" height="66" fill="var(--card)" stroke="var(--line)"/><text x="36" y="117" font-weight="700" fill="var(--green)">② AI 閘道與編排層</text><text x="36" y="141" fill="var(--mute)" font-size="12.5">LiteLLM 企業模型閘道（Smart Routing、Fallback、Token 成本控管、FinOps）· vLLM 推論叢集 · MCP Hub · LLMOps</text><rect x="20" y="168" width="770" height="66" fill="var(--card)" stroke="var(--line)"/><text x="36" y="193" font-weight="700" fill="var(--green)">③ 資料與預測層</text><text x="36" y="217" fill="var(--mute)" font-size="12.5">雙環資料匯流（Kafka + MQTT）· 蜂巢資料湖倉 Bronze／Silver／Gold · AIDC GPU 算力調度（MIG 切片）· 邊緣推論</text><rect x="20" y="244" width="770" height="66" fill="var(--card)" stroke="var(--line)"/><text x="36" y="269" font-weight="700" fill="var(--green)">④ 既有核心系統（不動核心）</text><text x="36" y="293" fill="var(--mute)" font-size="12.5">SAP S/4HANA · MES · PLM · APS · Notes · 醫療 FHIR · 金流帳務</text><path d="M720 244 V234" stroke="var(--gold)" stroke-width="1.6"/><path d="M715 236 l5 -8 l5 8z" fill="var(--gold)"/><path d="M720 168 V158" stroke="var(--gold)" stroke-width="1.6"/><path d="M715 160 l5 -8 l5 8z" fill="var(--gold)"/><path d="M720 92 V82" stroke="var(--gold)" stroke-width="1.6"/><path d="M715 84 l5 -8 l5 8z" fill="var(--gold)"/><rect x="806" y="16" width="174" height="294" fill="var(--green)"/><g fill="var(--bg)"><text x="820" y="42" font-weight="700">⑤ 治理與資安</text><text x="820" y="74" font-size="12">ISO 42001 AI 治理</text><text x="820" y="98" font-size="12">ISO 27001 · NIST CSF 2.0</text><text x="820" y="122" font-size="12">零信任 · API 防護</text><text x="820" y="146" font-size="12">Human-in-the-Loop</text><text x="820" y="170" font-size="12">不可變稽核日誌</text><text x="820" y="194" font-size="12">金管會 GenAI 指引</text><text x="820" y="218" font-size="12">21 CFR Part 11 · GxP</text><text x="820" y="242" font-size="12">FinOps 成本分攤</text><text x="820" y="266" font-size="12">資料分級四級</text></g><rect x="20" y="326" width="960" height="58" fill="var(--label)"/><text x="36" y="350" font-weight="700" fill="var(--brick)">推進方法</text><text x="36" y="372" fill="var(--ink)" font-size="12.5">現況盤點 → 範圍確認 → 平台選型 → PoC 驗證 → 建置驗收 → 維運交接（六階段決策閘門 · 快速勝利場景先行）</text></svg></div>
@@ -7842,7 +7872,7 @@ html[data-theme="klimt"] .nd-fit-card {
          ========================================================================== -->
     <section id="docs" class="strategic-section reveal" aria-label="企業級 AI 專區 - docs">
       <div class="container">
-<div class="eyebrow">15 · Documents</div>
+<div class="eyebrow">11 · Documents</div>
  <h2>文件線上預覽與下載</h2><p class="sub">View online or download PDF</p>
  <p class="mute">點選封面可線上翻頁預覽，或下載 PDF。</p>
  <div class="grid3">
@@ -8162,41 +8192,34 @@ html[data-theme="klimt"] .nd-fit-card {
 
     function setLanguage(lang) {
       if (!['zh', 'en', 'ja'].includes(lang)) lang = 'zh';
-      currentLanguage = lang;
+      if (lang === 'en') {
+        try { localStorage.setItem('hl_lang', 'en'); } catch(e) {}
+        window.location.href = 'en.html';
+        return;
+      }
+      if (lang === 'ja') {
+        try { localStorage.setItem('hl_lang', 'ja'); } catch(e) {}
+        window.location.href = 'ja.html';
+        return;
+      }
+      currentLanguage = 'zh';
 
       // Update button highlights
       ['zh', 'en', 'ja'].forEach(l => {
         const topBtn = document.getElementById(`btn-lang-${l}`);
-        if (topBtn) topBtn.classList.toggle('active', l === lang);
+        if (topBtn) topBtn.classList.toggle('active', l === 'zh');
         const drawerBtn = document.getElementById(`drawer-lang-${l}`);
-        if (drawerBtn) drawerBtn.classList.toggle('active', l === lang);
+        if (drawerBtn) drawerBtn.classList.toggle('active', l === 'zh');
       });
 
-      // Update document title and html lang attribute
-      document.title = i18n[lang].doc_title;
-      document.documentElement.lang = (lang === 'zh') ? 'zh-Hant' : lang;
-
-      // Translate all DOM elements with data-i18n
-      document.querySelectorAll('[data-i18n]').forEach(el => {
-        const key = el.getAttribute('data-i18n');
-        if (i18n[lang] && i18n[lang][key]) {
-          el.textContent = i18n[lang][key];
-        }
-      });
-
-      try {
-        localStorage.setItem('hl_lang', lang);
-      } catch(e) {}
+      document.title = i18n.zh.doc_title;
+      document.documentElement.lang = 'zh-Hant';
+      try { localStorage.setItem('hl_lang', 'zh'); } catch(e) {}
     }
 
-    // Auto load stored language
+    // Keep index.html cleanly in Traditional Chinese when visited directly or returned from en.html/ja.html
     window.addEventListener('DOMContentLoaded', () => {
-      try {
-        const stored = localStorage.getItem('hl_lang');
-        if (stored && ['zh', 'en', 'ja'].includes(stored)) {
-          setLanguage(stored);
-        }
-      } catch(e) {}
+      setLanguage('zh');
     });
 
 
