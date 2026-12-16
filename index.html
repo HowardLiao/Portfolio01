@@ -5773,7 +5773,7 @@ html[data-theme="klimt"] .nd-fit-card {
               <div class="step-box">
                 <div class="step-box-title">⚡ 總結承諾 (Commitment)</div>
                 <p class="step-box-text">
-                  以「先串資料、再談 AI、不動核心」為鐵律，90 天內提出具備財務假設的 AI 價值地圖；以企業數位平台企業數位平台打通全廠 API 與資料湖倉；讓新廠與新用例按範本快速複製，將每一分 IT 投資精確兌現為毛利與營運資本釋放。
+                  以「先串資料、再談 AI、不動核心」為鐵律，90 天內提出具備財務假設的 AI 價值地圖；以企業數位平台打通全廠 API 與資料湖倉；讓新廠與新用例按範本快速複製，將每一分 IT 投資精確兌現為毛利與營運資本釋放。
                 </p>
               </div>
             </div>
@@ -7740,7 +7740,7 @@ html[data-theme="klimt"] .nd-fit-card {
             <!-- Q6: 企業數位平台 Data Foundation & Zero-Load CDC -->
             <div class="faq-card">
               <div class="faq-question" onclick="toggleFaq(this)">
-                <span>Q: 企業數位平台企業數位平台如何構建全廠資料底座？如何做到對生產系統零負載？</span>
+                <span>Q: 企業數位平台如何構建全廠資料底座？如何做到對生產系統零負載？</span>
                 <span class="faq-toggle-icon">▼</span>
               </div>
               <div class="faq-answer">
@@ -8729,7 +8729,7 @@ html[data-theme="klimt"] .nd-fit-card {
         {"id":"L4","t":"AI 產品","it":["品質 Copilot：NCR 初稿、8D 根因建議、客訴回覆草稿","報價助理：相似規格與歷史報價檢索","供應鏈預警：缺料、替代料、呆滯與交期風險"],"tech":"每個產品有事業群 PO、驗收標準與損益科目；新用例照黃金路徑上線","f":"每個 AI 產品指定事業群 PO，上線前先定驗收標準"},
         {"id":"L3","t":"Agent 應用中樞","it":["Agentic RAG：SOP、IATF 16949 文件、客戶規範，Hybrid 向量檢索強制附版本來源","Model Context Protocol（MCP）：以標準協定串接 S/4HANA、PLM、MES","Human-in-the-Loop：重大異動、簽核與高風險預測必須人工核可"],"tech":"LangGraph 或 CrewAI；自建 MCP Server；Milvus 或 pgvector","f":"Agentic RAG 強制附來源；MCP 協定隔離 SAP；高風險必留稽核軌跡"},
         {"id":"L2","t":"HowardRoute 閘道 ＋ 算力推論中心 算力 ＋ 製造預測核心","it":["HowardRoute：語意快取直通、難度分級路由、Token 成本與配額治理、IP Clean Room 隔離","算力推論中心：自建地端推論叢集（vLLM）＋ 雲端模型備援；算力利用率治理與排程優先權","製造預測核心：SPC／AOI 瑕疵影像分類、設備殘餘壽命（RUL）預測、排產優化演算法"],"tech":"LiteLLM 企業版；vLLM 推論叢集；K8s GPU Operator；MLflow 模型註冊庫；Triton Inference Server","f":"地端與雲端模型並用，依機敏等級路由；Token 成本分攤至各事業群；算力以 K8s GPU Operator 動態調配"},
-        {"id":"L1","t":"資料產品與湖倉（企業數位平台 企業數位平台）","it":["Bronze：保留異動日誌與原始封包，不可竄改的審計憑證","Silver：跨系統清洗對齊（統一料號、工單、BOM、良率口徑）","Gold：以業務主題為中心的資料產品（品質湖、供應鏈特徵庫、設備健康特徵）"],"tech":"Delta Lake 或 Apache Iceberg；Trino 分散式查詢引擎；dbt 轉換與品質測試；Great Expectations","f":"資料產品必須定義 Data Contract（資料契約）與 SLA；以 CDC 取代定時整批傾倒，減輕來源系統負載"},
+        {"id":"L1","t":"資料產品與湖倉（企業數位平台）","it":["Bronze：保留異動日誌與原始封包，不可竄改的審計憑證","Silver：跨系統清洗對齊（統一料號、工單、BOM、良率口徑）","Gold：以業務主題為中心的資料產品（品質湖、供應鏈特徵庫、設備健康特徵）"],"tech":"Delta Lake 或 Apache Iceberg；Trino 分散式查詢引擎；dbt 轉換與品質測試；Great Expectations","f":"資料產品必須定義 Data Contract（資料契約）與 SLA；以 CDC 取代定時整批傾倒，減輕來源系統負載"},
         {"id":"L0","t":"系統來源與雙環資料匯流排","it":["IT 環：SAP S/4HANA、PLM、QMS、CRM、SRM 等營運系統","OT 環：MES、設備 PLC、AOI 檢驗機、測試站、環境感知器","雙環匯流排：IT 與 OT 網路實體或邏輯隔離（IEC 62443 工控分區）"],"tech":"Kafka 或 Redpanda（CDC 事件匯流排）；Debezium（無負載監聽日誌）；MQTT Broker（EMQX）／OPC UA 閘道","f":"嚴守「切換期不碰核心」，以唯讀方式抽取；邊緣推論節點本地緩存，斷線仍可持續判等"},
         {"id":"GOV","t":"AI 治理與資安主軸（貫穿全層）","it":["ISO 42001（AIMS 人工智慧管理系統）＋ ISO 27001（ISMS）雙重架構","四級資料分類：公開、內部、機敏（工藝參數）、極機敏（客戶設計圖紙、報價）","完整稽核日誌：每一次 Prompt、回應、模型版本、呼叫者身分永久留存"],"tech":"Keycloak 或 Azure AD SSO；Open Policy Agent（OPA）；Presidio 機敏資料遮罩；Splunk／ELK 稽核日誌","f":"極機敏資料嚴禁出境或進入公開雲模型；定期執行紅隊演練與模型偏誤稽核；符合 EU AI Act 與供應鏈資安規範"}
       ];
