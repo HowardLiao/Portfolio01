@@ -19,7 +19,7 @@
 
 ## ⚡ 四大 C-Level 量化戰情指標 (Quantified Impact)
 
-- **$10M+ 全球 IT / ERP 資本治理**：跨國 IT、SAP S/4HANA 與外包 SI 顧問年度預算治理（歷史峰值最高達 $14M+）。
+- **US$10–12M 全球 IT / ERP 資本治理**：跨國 IT、SAP S/4HANA 與外包 SI 顧問年度預算治理。
 - **100% 核心服務零重大中斷 (Zero Outage)**：連續 24+ 個月百萬高併發零停機，GKE 多雲容器與 MongoDB Atlas 跨區高可用（Google Cloud APAC 客戶成功案例）。
 - **-30% 跨國多雲持有成本 (FinOps)**：落實 FinOps 多雲資源精準治理與動態容量縮放，年省 30% 基礎設施持有成本。
 - **+15% 智慧製造關鍵產品良率**：Edge AIoT 千台 SMT 機台串接與機器學習不良預測模型，同時帶動 OEE 提升 18%。
@@ -33,11 +33,11 @@
    - 轉折二：雲端高可用 ➜ AI 雙中樞模型網關 (隆中網絡 ➜ 跨國高科技集團)
    - 轉折三：三位一體 ➜ 終極戰略交會 (製造機台/MES/SAP + 百萬高併發零停機 + 多模型網關與 ISO 42001)
 2. **四大架構中樞 (Four Core Hubs)**：
-   - `HowardAGent` 應用中樞 (MCP Hub, Agentic RAG, Human-in-the-Loop, 流程自動化 +55%)
+   - `Agent 應用中樞 (MCP Hub, Agentic RAG, Human-in-the-Loop, 流程自動化 +55%)
    - `HowardRoute` 企業模型網關 (LiteLLM OpenAI 相容, Smart Routing, Token 成本 -30%+, 毫秒級 Fallback)
-   - `HowardAIDC` 算力推論中心 (800V DC 液冷, K8s GPU Operator, MIG 切片, vLLM PagedAttention, 私有模型 LoRA)
-   - `HowardPro` 製造預測核心 (Clean Core 痛點攻堅, 替代料智能選用, 工單齊套料預警, AutoML 設備預防保養, 良率 +15%, OEE +18%)
-3. **蜂巢計畫 (Project Hive)**：
+   - `算力推論中心 (高壓直流 液冷, K8s GPU Operator, MIG 切片, vLLM PagedAttention, 私有模型 LoRA)
+   - `製造預測核心 (Clean Core 痛點攻堅, 替代料智能選用, 工單齊套料預警, AutoML 設備預防保養, 良率 +15%, OEE +18%)
+3. **企業數位平台**：
    - 雙環資料匯流排 (Kafka CDC + MQTT 邊緣)
    - 湖倉三層結構 (Bronze 原始層 / Silver 清洗層 / Gold 主題層)
    - Purdue 5 層模型與 IEC 62443 工業 DMZ 分區，產線「斷網不停線」本地佇列機制
