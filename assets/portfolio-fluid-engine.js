@@ -45,10 +45,10 @@
       gateTrip: (g) => `⚠ GATE 0${g} 斷路阻斷 — 下游失電保護`,
       oscLabel: '即時算力電流示波',
       flowNodes: [
-        { id: 's4', label: 'SAP S/4HANA', detail: 'OData / RFC 唯讀事件流，不動核心代碼，2027 切換零干擾。' },
-        { id: 'cdc', label: 'Hive CDC 匯流排', detail: 'Debezium + Kafka 毫秒級雙環事件匯流排，對生產 DB 零查詢負載。' },
+        { id: 's4', label: 'SAP S/4HANA', detail: 'OData / RFC 唯讀事件流，不動核心代碼，後續切換零干擾。' },
+        { id: 'cdc', label: 'CDC 匯流排', detail: 'Debezium + Kafka 毫秒級雙環事件匯流排，對生產 DB 零查詢負載。' },
         { id: 'gw', label: 'HowardRoute 網關', detail: '250+ 模型動態路由，高頻語意快取直通，Token 成本降 20–40%。' },
-        { id: 'agent', label: 'HowardAGent 中樞', detail: 'Agentic RAG + MCP 工具封裝，關鍵寫回強制 Human-in-the-Loop 簽核。' }
+        { id: 'agent', label: 'Agent 應用中樞', detail: 'Agentic RAG + MCP 工具封裝，關鍵寫回強制 Human-in-the-Loop 簽核。' }
       ]
     },
     en: {
@@ -70,9 +70,9 @@
       oscLabel: 'Live Load Current Waveform',
       flowNodes: [
         { id: 's4', label: 'SAP S/4HANA', detail: 'Read-only OData/RFC event stream — zero core modification for 2027 go-live.' },
-        { id: 'cdc', label: 'Hive CDC Bus', detail: 'Debezium + Kafka millisecond dual-ring streaming with zero load on production DB.' },
+        { id: 'cdc', label: 'CDC Bus', detail: 'Debezium + Kafka millisecond dual-ring streaming with zero load on production DB.' },
         { id: 'gw', label: 'HowardRoute GW', detail: '250+ model smart routing & semantic cache reducing token spend by 20–40%.' },
-        { id: 'agent', label: 'HowardAGent Hub', detail: 'Agentic RAG + MCP governance with mandatory Human-in-the-Loop write-back.' }
+        { id: 'agent', label: 'Agent 應用中樞 Hub', detail: 'Agentic RAG + MCP governance with mandatory Human-in-the-Loop write-back.' }
       ]
     },
     ja: {
@@ -94,9 +94,9 @@
       oscLabel: 'リアルタイム電流波形',
       flowNodes: [
         { id: 's4', label: 'SAP S/4HANA', detail: 'OData/RFC 読み取り専用ストリーム。コア無改変で2027年移行に完全対応。' },
-        { id: 'cdc', label: 'Hive CDC バス', detail: 'Debezium + Kafka ミリ秒級ストリーミング。基幹DBへの負荷ゼロ。' },
+        { id: 'cdc', label: 'CDC バス', detail: 'Debezium + Kafka ミリ秒級ストリーミング。基幹DBへの負荷ゼロ。' },
         { id: 'gw', label: 'HowardRoute GW', detail: '250+モデルの動的ルーティングと意味キャッシュでトークンコスト20〜40%削減。' },
-        { id: 'agent', label: 'HowardAGent 中枢', detail: 'Agentic RAG + MCP 統合。重要書戻しは必ず Human-in-the-Loop 承認を実施。' }
+        { id: 'agent', label: 'Agent 應用中樞 中枢', detail: 'Agentic RAG + MCP 統合。重要書戻しは必ず Human-in-the-Loop 承認を実施。' }
       ]
     }
   }[LANG];
