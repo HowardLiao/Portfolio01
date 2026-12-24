@@ -5283,6 +5283,9 @@ html[data-theme="klimt"] .nd-fit-card {
 
       <!-- Masthead Action Bar (Search, 6-Theme Switcher, Language Switcher & Nav) -->
       <div class="masthead-actions">
+        <a href="3d.html" class="neon-icon-btn" style="text-decoration:none;" title="進入 3D 微縮熱帶群島互動導覽">
+          <span>🏝️</span><span class="btn-label-desk">3D 群島</span>
+        </a>
         <button class="neon-icon-btn" id="neonSearchBtn" onclick="openNeonSearch()" aria-label="全域快速檢索 (⌘K)" title="全域快速檢索 (⌘K)">
           <span>🔍</span><span class="btn-label-desk">檢索</span><span class="neon-kbd btn-label-desk">⌘K</span>
         </button>
@@ -5342,6 +5345,7 @@ html[data-theme="klimt"] .nd-fit-card {
               </p>
 
               <div class="hero-cta-group">
+                <a href="3d.html" class="btn-hero btn-hero-primary" style="background:linear-gradient(135deg,#0284c7,#0ea5e9);border-color:#38bdf8;color:#fff;">🏝️ 3D 微縮群島漫遊</a>
                 <a href="#cases" class="btn-hero btn-hero-primary" data-i18n="btn_cases">🏆 檢視旗艦案例</a>
                 <a href="#architecture" class="btn-hero btn-hero-secondary" data-i18n="btn_arch">⚙️ 探索企業 AI 雙中樞</a>
                 <button onclick="copyContactInfo()" class="btn-hero btn-hero-secondary" data-i18n="btn_copy_card">📋 複製高管名片</button>
@@ -8439,18 +8443,20 @@ html[data-theme="klimt"] .nd-fit-card {
         config: "SLA 可用性：99.95% ｜ 延遲：P95 < 850ms ｜ 併發支持：> 2,000 TPS ｜ 配置：--airs-mode strict --require-human-sign true"
       },
       {
-        title: "🔀 HowardRoute 企業智能模型網關 (LiteLLM Compatible Gateway)",
+        title: "🔀 HowardRoute 企業智能模型網關 (LiteLLM & Portkey Compatible Gateway)",
         subtitle: "統一 OpenAI 相容網關、Smart Routing 與 Token FinOps 成本治理 ｜ 成本縮減 30%+",
         specs: [
-          "提供統一標準 OpenAI 規格 API 端點，無縫聚合 250+ 雲端商業大模型與地端私有開源模型。",
+          "提供統一標準 OpenAI 規格 API 端點，相容 LiteLLM / Portkey 協議，無縫聚合 250+ 雲端商業大模型與地端私有開源模型。",
           "Smart Routing 智能分流：日常對話走 8B/14B 小模型，高難度代碼與多步推理走高階大模型。",
           "毫秒級自動備援（Fallback）：主供應商異常時零秒無感切換次要端點。",
-          "Token 級 FinOps：即時用量儀表板、事業群配額隔離與精準成本分攤 (Chargeback)。"
+          "Token 級 FinOps：即時用量儀表板、事業群配額隔離與精準成本分攤 (Chargeback)。",
+          "高規替代方案對接：支援 Portkey (Palo Alto Prisma AIRS)、Kong AI Gateway 與 Cloudflare 邊緣閘道。"
         ],
         sec: [
           "零資料保留 (Zero Data Retention)：客戶設計圖紙與報價只走地端專屬模型，確保資料主權。",
           "即時流量鏡像與異常行為防禦：防範惡意頻率爆發 (Rate Limiting) 與未授權越權讀取。",
-          "嚴格列級與欄位權限控制，全面阻斷非授權跨客戶資料調閱。"
+          "嚴格列級與欄位權限控制，全面阻斷非授權跨客戶資料調閱。",
+          "架構決策指引：高階資安首選 TypeScript 原生之 Portkey (Prisma AIRS) 記憶體安全閘道與 Kong AI Prompt Guard。"
         ],
         config: "SLA 可用性：99.99% ｜ 延遲：內部路由轉發 < 12ms ｜ 配置：--smart-routing true --token-budget-enforced true"
       },
