@@ -747,7 +747,7 @@
     if (t) document.documentElement.dataset.theme = t;
   } catch(e) {}
 
-  function toggleTheme() {
+  function toggleTheme {
     const d = document.documentElement;
     const cur = d.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
     d.dataset.theme = cur === 'dark' ? 'light' : 'dark';
@@ -787,7 +787,7 @@
     }
   }
 
-  function cycleNextTab() {
+  function cycleNextTab {
     const btns = document.querySelectorAll('.tab-btn');
     let activeIdx = 0;
     btns.forEach((b, i) => { if (b.classList.contains('active')) activeIdx = i; });
@@ -1376,7 +1376,7 @@
       <a href="architecture.html" class="on" hreflang="zh">繁中</a>
       <a href="index.html" hreflang="zh">個人履歷首頁</a>
     </div>
-    <button class="tbtn" id="theme" aria-label="Theme" onclick="toggleTheme()">◐</button>
+    <button class="tbtn" id="theme" aria-label="Theme" onclick="toggleTheme">◐</button>
   </div>
 </header>
 
@@ -2705,7 +2705,7 @@
 
   <!-- Mobile Floating Dock -->
   <div class="mobile-dock">
-    <button class="dock-btn" onclick="cycleNextTab()"><span>📑</span> 下一章節</button>
+    <button class="dock-btn" onclick="cycleNextTab"><span>📑</span> 下一章節</button>
     <a href="Enterprise_AI_Architect_Howard_Security_Architecture.drawio" class="dock-btn highlight" download><span>📥</span> Draw.io</a>
     <button class="dock-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})"><span>🔝</span> 頂部</button>
   </div>

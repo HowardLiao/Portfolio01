@@ -1127,12 +1127,12 @@ th.hw{background:var(--howard-border);color:#fff}
 
     <div class="net-toggle">
      <label style="font-size:13.5px;font-weight:600;cursor:pointer">
-      <input type="checkbox" id="net-offline" onchange="updateSimOnlineStatus()"> 模擬產線海纜斷線 (Offline 斷網模式)
+      <input type="checkbox" id="net-offline" onchange="updateSimOnlineStatus"> 模擬產線海纜斷線 (Offline 斷網模式)
      </label>
     </div>
     <div id="net-status-text" style="font-size:12px;color:var(--howard-border);margin-top:4px">● 外網連線狀態正常（多雲通道已就緒）</div>
 
-    <button class="sim-run-btn" onclick="runSimulation()">🚀 執行動態路由分析 (Simulate Routing)</button>
+    <button class="sim-run-btn" onclick="runSimulation">🚀 執行動態路由分析 (Simulate Routing)</button>
    </div>
   </div>
 
@@ -1631,11 +1631,11 @@ th.hw{background:var(--howard-border);color:#fff}
   <div class="calc-slider-row">
    <div class="calc-input-group">
     <label id="req-label">企業每月 AI 總請求次數：<b>5,000,000</b> 次 (500 萬次/月)</label>
-    <input type="range" id="req-slider" min="500000" max="30000000" step="500000" value="5000000" oninput="updateFinOpsCalc()">
+    <input type="range" id="req-slider" min="500000" max="30000000" step="500000" value="5000000" oninput="updateFinOpsCalc">
    </div>
    <div class="calc-input-group">
     <label id="edge-ratio-label">地端私有 SLM 承載率：<b>70%</b> (30% 脫敏上雲)</label>
-    <input type="range" id="edge-slider" min="10" max="90" step="5" value="70" oninput="updateFinOpsCalc()">
+    <input type="range" id="edge-slider" min="10" max="90" step="5" value="70" oninput="updateFinOpsCalc">
    </div>
   </div>
 
@@ -1727,7 +1727,7 @@ th.hw{background:var(--howard-border);color:#fff}
 <script>
 // Theme Switcher
 const themeBtn = document.getElementById('theme');
-themeBtn.addEventListener('click', () => {
+themeBtn.addEventListener('click',  => {
   const current = document.documentElement.getAttribute('data-theme');
   const next = current === 'dark' ? 'light' : 'dark';
   document.documentElement.setAttribute('data-theme', next);
@@ -1794,7 +1794,7 @@ function loadPreset(idx) {
     else b.classList.remove('active');
   });
   document.getElementById('sim-prompt').value = presets[idx];
-  runSimulation();
+  runSimulation;
 }
 
 let currentSimMode = 'howard';
@@ -1802,10 +1802,10 @@ function setMode(mode, btn) {
   document.querySelectorAll('.mode-btn').forEach(b => b.classList.remove('active'));
   btn.classList.add('active');
   currentSimMode = mode;
-  runSimulation();
+  runSimulation;
 }
 
-function updateSimOnlineStatus() {
+function updateSimOnlineStatus {
   const isOffline = document.getElementById('net-offline').checked;
   const statusEl = document.getElementById('net-status-text');
   if (isOffline) {
@@ -1813,11 +1813,11 @@ function updateSimOnlineStatus() {
   } else {
     statusEl.innerHTML = '<span style="color:var(--howard-border)">● 外網連線狀態正常（多雲通道已就緒）</span>';
   }
-  runSimulation();
+  runSimulation;
 }
 
 // Live Route Simulation Logic
-function runSimulation() {
+function runSimulation {
   const prompt = document.getElementById('sim-prompt').value || presets[0];
   const isOffline = document.getElementById('net-offline').checked;
   
@@ -1908,8 +1908,8 @@ function runSimulation() {
 
   // Update JSON audit log
   const auditData = {
-    timestamp: new Date().toISOString(),
-    request_id: 'REQ-ENT-' + Math.floor(100000 + Math.random() * 900000),
+    timestamp: new Date.toISOString,
+    request_id: 'REQ-ENT-' + Math.floor(100000 + Math.random * 900000),
     routing_strategy: currentSimMode,
     network_status: isOffline ? 'OFFLINE_AIRGAPPED' : 'ONLINE',
     detected_entities: hasSecret ? ["PROPRIETARY_HARDWARE", "CIRCUIT_TELEMETRY", "BOM_ID"] : ["PUBLIC_QUERY"],
@@ -1930,10 +1930,10 @@ function setTree(q, ans, btn) {
   const parent = btn.parentElement;
   parent.querySelectorAll('.tree-opt').forEach(b => b.classList.remove('selected'));
   btn.classList.add('selected');
-  updateTreeRecommendation();
+  updateTreeRecommendation;
 }
 
-function updateTreeRecommendation() {
+function updateTreeRecommendation {
   const box = document.getElementById('tree-recommendation');
   if (treeAnswers[1] && treeAnswers[2]) {
     box.innerHTML = `
@@ -1967,11 +1967,11 @@ function updateTreeRecommendation() {
 }
 
 // Dual Slider FinOps Calculator
-function updateFinOpsCalc() {
+function updateFinOpsCalc {
   const req = parseInt(document.getElementById('req-slider').value, 10);
   const edgeRatio = parseInt(document.getElementById('edge-slider').value, 10);
   
-  document.getElementById('req-label').innerHTML = `企業每月 AI 總請求次數：<b>${req.toLocaleString()}</b> 次 (${(req / 1000000).toFixed(1)} 萬次/月)`;
+  document.getElementById('req-label').innerHTML = `企業每月 AI 總請求次數：<b>${req.toLocaleString}</b> 次 (${(req / 1000000).toFixed(1)} 萬次/月)`;
   document.getElementById('edge-ratio-label').innerHTML = `地端私有 SLM 承載率：<b>${edgeRatio}%</b> (${100 - edgeRatio}% 脫敏上雲)`;
 
   // Assumptions:
@@ -1987,14 +1987,14 @@ function updateFinOpsCalc() {
   const cloudCost = req * ((100 - edgeRatio) / 100) * 0.012;
   const costHoward = Math.round(edgeCost + cloudCost);
 
-  document.getElementById('cost-pure').textContent = '$' + costPure.toLocaleString();
-  document.getElementById('cost-pure-twd').textContent = '每月約 NT$ ' + Math.round(costPure * 32).toLocaleString();
+  document.getElementById('cost-pure').textContent = '$' + costPure.toLocaleString;
+  document.getElementById('cost-pure-twd').textContent = '每月約 NT$ ' + Math.round(costPure * 32).toLocaleString;
   
-  document.getElementById('cost-mix').textContent = '$' + costMix.toLocaleString();
-  document.getElementById('cost-mix-twd').textContent = '每月約 NT$ ' + Math.round(costMix * 32).toLocaleString();
+  document.getElementById('cost-mix').textContent = '$' + costMix.toLocaleString;
+  document.getElementById('cost-mix-twd').textContent = '每月約 NT$ ' + Math.round(costMix * 32).toLocaleString;
   
-  document.getElementById('cost-howard').textContent = '$' + costHoward.toLocaleString();
-  document.getElementById('cost-howard-twd').textContent = '每月約 NT$ ' + Math.round(costHoward * 32).toLocaleString();
+  document.getElementById('cost-howard').textContent = '$' + costHoward.toLocaleString;
+  document.getElementById('cost-howard-twd').textContent = '每月約 NT$ ' + Math.round(costHoward * 32).toLocaleString;
 
   // Update progress bars
   const mixPct = Math.round((costMix / costPure) * 100);
@@ -2009,14 +2009,14 @@ function updateFinOpsCalc() {
   const annualSavingsUsd = (costPure - costHoward) * 12;
   const annualSavingsTwd = annualSavingsUsd * 32;
   document.getElementById('annual-savings').innerHTML = `
-    🚀 每年預計為集團節省：USD $${annualSavingsUsd.toLocaleString()} (約合 NT$ ${Math.round(annualSavingsTwd).toLocaleString()} 新台幣)
+    🚀 每年預計為集團節省：USD $${annualSavingsUsd.toLocaleString} (約合 NT$ ${Math.round(annualSavingsTwd).toLocaleString} 新台幣)
   `;
 }
 
 // Initialize on page load
-document.addEventListener('DOMContentLoaded', () => {
+document.addEventListener('DOMContentLoaded',  => {
   loadPreset(0);
-  updateFinOpsCalc();
+  updateFinOpsCalc;
 });
 </script>
   <script src="assets/portfolio-fluid-engine.js?v=2.1.0" defer></script>

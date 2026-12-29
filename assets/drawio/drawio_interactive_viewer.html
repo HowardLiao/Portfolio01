@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-TW">
 <head>
+<meta name="robots" content="noindex, nofollow">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>全球智造集團 · 企業主權 AI 路由器架構圖 Draw.io 官方動態預覽</title>
@@ -271,7 +272,7 @@
       try {
         const response = await fetch(diag.file);
         if (!response.ok) throw new Error("Local fetch failed: " + response.statusText);
-        const xml = await response.text();
+        const xml = await response.text;
         diagramCache[index] = xml;
         return xml;
       } catch (err) {
@@ -291,7 +292,7 @@
       tabs.forEach((tab, i) => {
         tab.classList.toggle("active", i === index);
         if (i === index) {
-          requestAnimationFrame(() => {
+          requestAnimationFrame( => {
             const tg = tab.parentElement;
             if (tg) tg.scrollLeft = Math.max(0, tab.offsetLeft - (tg.clientWidth - tab.offsetWidth) / 2);
           });
@@ -320,7 +321,7 @@
         viewerUrl = `https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&dark=${darkParam}#U${encodeURIComponent(diag.rawUrl)}`;
       }
 
-      frame.onload = () => {
+      frame.onload =  => {
         loader.classList.add("hidden");
       };
 
@@ -328,7 +329,7 @@
     }
 
     // 初始化載入（支援 ?diagram=haas 或索引參數）
-    window.addEventListener("DOMContentLoaded", () => {
+    window.addEventListener("DOMContentLoaded",  => {
       const params = new URLSearchParams(window.location.search);
       const q = params.get("diagram");
       let startIdx = 0;
